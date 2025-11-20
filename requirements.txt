@@ -1,0 +1,24 @@
+# --- Core server ---
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+
+# --- PDF processing ---
+pypdf
+
+# --- arXiv search ---
+arxiv
+
+# --- Embeddings + LLM (OpenRouter/OpenAI API) ---
+openai
+
+# --- Vector Store (ChromaDB) ---
+chromadb
+
+# --- Local embedding + reranker ---
+fastembed
+
+# --- Utilities ---
+numpy
+tqdm
